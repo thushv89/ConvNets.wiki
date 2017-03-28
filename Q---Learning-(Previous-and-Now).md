@@ -9,7 +9,9 @@ State History - {(s1,a1),(s2,a2),(s3,a3),(s4)}
 ## How Q-Learning implemented now
 
 State space - {distMSE, filter_count_0, filter_count_1, filter_count_2, ...}
+
 Action space - For a network with 3 convolutaional layers
+
 {[(remove,8),(do_nothing,0),(do_nothing,0)],
 [(do_nothing,0),(remove,8),(do_nothing,0)],
 [(do_nothing,0),(do_nothing,0),(remove,8)],
