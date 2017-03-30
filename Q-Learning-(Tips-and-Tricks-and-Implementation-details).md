@@ -1,5 +1,13 @@
-## How Q-Learning was implemented previously
+## Experience Replay
 
+In online settings, q-updates can be highly correlated. Idea of randomly sampling experience from a record of experience introduce decorrelation leading to better performance
+
+Storing experience needs to be done smartly. For example if the same action taken over and over again, measures should be taken to have a uniformly distributed record of experience instead of over populating it with the same action
+
+## Motivations from DQN
+Using two networks where one is updated slower than the other making q-predictions more stable
+
+## How Q-Learning was implemented previously
 State space - {layer_id, distMSE, filter_count}
 Action space - {(do_nothing,0),(finetune,0),(add,16),(remove,8)}
 
